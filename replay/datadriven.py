@@ -42,14 +42,15 @@ def windows(S, cap, f):
     """Least route cost of every vertex, and for every date after the founder's what Proposition 1 gives: the
     carried loading with its window when the least cost is finite and attained once; 'tied', with the ranks that
     tie and no carried rank, when it is attained twice; 'unreachable' when no vertex of the date has a finite cost.
-    Costs stay in the extended reals until they are written: a date with one line has an infinite second cost."""
+    Compare costs at the reported precision (nine decimal places in degrees). A date with one line has an
+    infinite second cost."""
     lines, _ = tc.lines_of(S)
     T = len(S)
     V, E = tc.graph(lines, T, cap)
     B = tc.forward(V, E, f)
     dates, los, his = [], [], []
     for j in range(f[0] + 1, T + 1):
-        costs = sorted((B[v], v[1]) for v in V if v[0] == j)
+        costs = sorted((round(B[v], 9), v[1]) for v in V if v[0] == j)
         lo = costs[0][0] if costs else INF
         hi = costs[1][0] if len(costs) > 1 else INF
         status = 'unreachable' if lo == INF else 'tied' if lo == hi else 'carried'

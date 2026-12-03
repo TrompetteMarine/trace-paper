@@ -58,6 +58,12 @@ def cases(with_eigentrail):
     assert w['ranks'] == [None] and not w['window_nonempty']
     out['tie'] = {'dates': w['dates'], 'ranks': w['ranks'], 'window': w['window'], 'window_nonempty': w['window_nonempty']}
 
+    rotated_tie, _ = dd.windows([rotated(13), rotated(58)], 2, (1, 1))
+    assert all(rotated_tie[k] == v for k, v in out['tie'].items()), rotated_tie
+    for offset, rank in ((-1e-7, 1), (1e-7, 2)):
+        nearby, _ = dd.windows([rotated(13), rotated(58 + offset)], 2, (1, 1))
+        assert nearby['ranks'] == [rank] and nearby['window_nonempty'], nearby
+
     w = dd.windows([np.array([[2.0]]), np.array([[3.0]])], 2, (1, 1))[0]
     d = w['dates'][0]
     assert d['status'] == 'carried' and d['rank'] == 1 and d['lo'] == 0.0 and d['hi'] is None
