@@ -1,0 +1,10 @@
+{
+ "cos2": 0.999390827,
+ "cos26": 0.898794046,
+ "followed_entry_after": 0.999390827,
+ "followed_entry_before": 0.898794046,
+ "product_identity_worst": "3.3e-16",
+ "reflected_step_minus_diag_s_times_original": "2.2e-16",
+ "unsigned_adjacent_worst": "1.1e-16",
+ "verdict": "holds"
+}

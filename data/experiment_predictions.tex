@@ -1,0 +1,22 @@
+V1$\dagger$ & the event has frequency between 0.93 and 0.97 in each Gaussian cell & 36 & 0.940 to 0.960\\
+V2 & no certificate is false on the event & 40 & none, on or off it\\
+V3 & certified at every date in at least 0.90 of replications where the margin on the population exceeds $5^\circ$ & 10 & 0.995 to 1.000\\
+ & and in at most 0.05 where it is below $-5^\circ$ & 13 & 0.000\\
+V4 & five-date pair: order of the thresholds certified in at least 0.90 of replications where the margin exceeds $5^\circ$ & 4 & 1.000\\
+ & and in at most 0.05 where it is below $-5^\circ$ & 6 & 0.000\\
+V5$\dagger$ & TRACE wrong at no more than 0.002 of dates in the cells that are fast or have $K\ge100$ & 20 & 0.0000 to 0.0001\\
+ & slow, $K=10$, $T=10$: TRACE wrong at the last date in 0.003 to 0.03 of replications & 2 & 0.0115 to 0.0145\\
+ & slow, $K=10$, $T=100$: in 0.05 to 0.16 & 2 & 0.093 to 0.103\\
+V6$\dagger$ & MATCH wrong at no more than 0.01 of dates in the same twenty cells & 20 & 0.0000 to 0.0006\\
+ & slow, $K=10$: MATCH wrong at the last date in at least 0.03 ($T=10$) and 0.30 ($T=100$) of replications; outcome: excess over the bound & 4 & 0.034 to 0.124\\
+V7$\dagger$ & slow, $K=10$: TRACE wrong at the last date less often than MATCH; outcome: difference of the shares & 4 & 0.052 to 0.331\\
+V8 & slow, $K=10$, $T=100$: the last window is narrower for wrong labels, area under the curve at least 0.65 & 2 & 0.851 to 0.860\\
+V9 & END correct at between 0.44 and 0.54 of dates for $T=100$, $K\ge100$ & 8 & 0.451 to 0.455\\
+V10 & RANK wrong at the share of dates at which the pattern ranks second, within 0.02, $K\ge100$; outcome: deviation & 16 & 0.000\\
+V11 & the mean of $\max_j\eps^{\ast}_j$ falls as $K$ grows; outcome: least fall between successive $K$, degrees & 8 & 2.2 to 7.1\\
+ & and at $K=1000$ is below $12^\circ$ (fast) and $15^\circ$ (slow); outcome: value minus the bound, degrees & 8 & -8.1 to -5.1\\
+W1$\dagger$ & each of the five summaries has an area under the curve between 0.47 and 0.53 & 30 & 0.485 to 0.514\\
+W2$\dagger$ & the oracle classifier is right in 0.70 to 0.82 of replications & 6 & 0.757 to 0.770\\
+ & and at $K=1000$ within 0.05 of its value at $K=10$; outcome: difference & 2 & 0.004\\
+W3 & the order of the sample thresholds is the population order in at least 0.95 ($K=10$) and 0.999 ($K\ge100$) of replications; outcome: excess over the bound & 12 & 0.001 to 0.049\\
+C1$\dagger$ & Student arm: the event has frequency at most 0.80 & 4 & 0.000 to 0.006\\

@@ -1,0 +1,52 @@
+lag cap 2
+  9:1  direct exclusion [36.4, 47.6]
+      line_only              agreed      lower 9.714397068903248 upper 19.135663070299714
+      typed_block_graph      agreed      lower 9.714397068903248 upper 19.135663070299714
+      relaxed_internal_lines agreed      lower 9.714397068903248 upper 19.135663070299714
+  9:2  direct exclusion [42.4, 53.6]
+      line_only              excluded    lower 57.714397068902684 upper 66.28560293109672
+      typed_block_graph      possible    lower 9.714397068903248 upper 66.28560293109672
+      relaxed_internal_lines possible    lower 9.714397068903248 upper 66.28560293109672
+  10:1  direct exclusion [37.71, 46.29]
+      line_only              agreed      lower 9.714397068903248 upper 19.135663070299714
+      typed_block_graph      agreed      lower 9.714397068903248 upper 19.135663070299714
+      relaxed_internal_lines agreed      lower 9.714397068903248 upper 19.135663070299714
+  10:2  direct exclusion [43.71, 52.29]
+      line_only              excluded    lower 57.714397068902684 upper 66.28560293109672
+      typed_block_graph      possible    lower 9.714397068903248 upper 66.28560293109672
+      relaxed_internal_lines possible    lower 9.714397068903248 upper 66.28560293109672
+  path line_only lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '6:2', '8:1', '10:1']
+  path line_only upper 19.135663 ['1:1', '2:1', '3:1', '4:1', '6:2', '8:1', '10:1']
+  path typed_block_graph lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '6:2', '8:1', '10:1']
+  path typed_block_graph upper 19.135663 ['1:1', '2:1', '3:1', '4:1', '6:2', '8:1', '10:1']
+  path relaxed_internal_lines lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '6:2', '8:1', '10:1']
+  path relaxed_internal_lines upper 19.135663 ['1:1', '2:1', '3:1', '4:1', '6:2', '8:1', '10:1']
+  path line_only lower 57.714397 ['1:1', '2:1', '4:2', '6:1', '8:2', '10:2']
+  path line_only upper 66.285603 ['1:1', '3:2', '4:2', '6:1', '8:2', '10:2']
+  path typed_block_graph lower 9.714397 ['1:1', '2:1', '3:1', '5:1', '7:1,2', '8:2', '10:2']
+  path typed_block_graph upper 66.285603 ['1:1', '3:2', '4:2', '6:1', '8:2', '10:2']
+  path relaxed_internal_lines lower 9.714397 ['1:1', '2:1', '3:1', '5:1', '7:1,2', '8:2', '10:2']
+  path relaxed_internal_lines upper 66.285603 ['1:1', '3:2', '4:2', '6:1', '8:2', '10:2']
+lag cap 1
+  9:1  direct exclusion [36.4, 47.6]
+      line_only              unavailable lower None upper None
+      typed_block_graph      possible    lower 9.714397068903248 upper 90.0
+      relaxed_internal_lines possible    lower 9.714397068903248 upper None
+  9:2  direct exclusion [42.4, 53.6]
+      line_only              unavailable lower None upper None
+      typed_block_graph      possible    lower 9.714397068903248 upper 90.0
+      relaxed_internal_lines possible    lower 9.714397068903248 upper None
+  10:1  direct exclusion [37.71, 46.29]
+      line_only              unavailable lower None upper None
+      typed_block_graph      possible    lower 9.714397068903248 upper 90.0
+      relaxed_internal_lines possible    lower 9.714397068903248 upper None
+  10:2  direct exclusion [43.71, 52.29]
+      line_only              unavailable lower None upper None
+      typed_block_graph      possible    lower 9.714397068903248 upper 90.0
+      relaxed_internal_lines possible    lower 9.714397068903248 upper None
+  path typed_block_graph lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '5:1', '6:2', '7:1,2', '8:1', '9:1', '10:1']
+  path typed_block_graph upper 90.0 ['1:1', '2:2', '3:2', '4:2', '5:2', '6:1', '7:1,2', '8:1', '9:1', '10:1']
+  path relaxed_internal_lines lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '5:1', '6:2', '7:1,2', '8:1', '9:1', '10:1']
+  path typed_block_graph lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '5:1', '6:2', '7:1,2', '8:2', '9:2', '10:2']
+  path typed_block_graph upper 90.0 ['1:1', '2:2', '3:2', '4:2', '5:2', '6:1', '7:1,2', '8:1', '9:1', '10:2']
+  path relaxed_internal_lines lower 9.714397 ['1:1', '2:1', '3:1', '4:1', '5:1', '6:2', '7:1,2', '8:2', '9:2', '10:2']

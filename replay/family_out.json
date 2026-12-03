@@ -1,0 +1,6540 @@
+{
+ "crossing": {
+  "mode": "point",
+  "rho": null,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   14.0,
+   14.0
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     89.0,
+     89.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     77.0,
+     77.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     26.0,
+     26.0
+    ],
+    "class": "compulsory",
+    "refuted": [
+     "optional",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "5648d1019f7058b4d4dcc98807f22169f379dfae5d3d701d5940511a9af767b1",
+  "check_ii": {
+   "worst_abs_diff": 0.0,
+   "widest_enclosure": 0.0,
+   "classes_equal": [
+    33,
+    33
+   ]
+  },
+  "conditioning": {
+   "largest_condition_number": 9.0,
+   "rank1_residual_bound_deg": "3.181e-14"
+  }
+ },
+ "crossing_flip13": {
+  "mode": "point",
+  "rho": null,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   2.0,
+   2.0
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     89.0,
+     89.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     88.0,
+     88.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     2.0,
+     2.0
+    ],
+    "A": [
+     14.0,
+     14.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     77.0,
+     77.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     14.0,
+     14.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     90.0,
+     90.0
+    ],
+    "A": [
+     2.0,
+     2.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "1b8399f88066570f20e1a32931fcd84cb7c5c1f897dfa7226af56bd1d93d0899",
+  "check_ii": {
+   "worst_abs_diff": 0.0,
+   "widest_enclosure": 0.0,
+   "classes_equal": [
+    33,
+    33
+   ]
+  },
+  "conditioning": {
+   "largest_condition_number": 9.0,
+   "rank1_residual_bound_deg": "3.181e-14"
+  }
+ },
+ "two_terminals": {
+  "mode": "point",
+  "rho": null,
+  "cap": 4,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "6:2",
+  "B_fy": [
+   18.0,
+   18.0
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     18.0,
+     18.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     72.0,
+     72.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     36.0,
+     36.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     54.0,
+     54.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     54.0,
+     54.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     36.0,
+     36.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     72.0,
+     72.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     18.0,
+     18.0
+    ],
+    "A": [
+     18.0,
+     18.0
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 56,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "57775377989e9c491992b9bcafdb19a0a423953542d52930437a767ebf5ea5af",
+  "check_ii": {
+   "worst_abs_diff": 0.0,
+   "widest_enclosure": 0.0,
+   "classes_equal": [
+    8,
+    8
+   ]
+  },
+  "conditioning": {
+   "largest_condition_number": 4.0,
+   "rank1_residual_bound_deg": "9.483e-15"
+  }
+ },
+ "treasury_main": {
+  "mode": "point",
+  "rho": null,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:1",
+  "B_fy": [
+   27.856564428,
+   27.856564987
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     75.02286371,
+     75.022872114
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     88.355898912,
+     88.355907315
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:4",
+    "M": [
+     88.79155001,
+     88.791568179
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:5",
+    "M": [
+     88.02540604,
+     88.025424209
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:6",
+    "M": [
+     89.631042945,
+     89.631049737
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:7",
+    "M": [
+     89.520483919,
+     89.520490711
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:8",
+    "M": [
+     89.979595162,
+     89.97959928
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:9",
+    "M": [
+     89.973230937,
+     89.973236061
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "2:10",
+    "M": [
+     89.992943686,
+     89.99294881
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     40.031710272,
+     40.031712704
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     70.670612117,
+     70.670615132
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     83.287636081,
+     83.287639546
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:4",
+    "M": [
+     81.854806697,
+     81.854813567
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:5",
+    "M": [
+     84.204273582,
+     84.204281318
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:6",
+    "M": [
+     87.603326782,
+     87.603331133
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:7",
+    "M": [
+     88.02540604,
+     88.025424209
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:8",
+    "M": [
+     88.79155001,
+     88.791568179
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:9",
+    "M": [
+     89.520483919,
+     89.520490711
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "3:10",
+    "M": [
+     89.520483919,
+     89.520490711
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     37.899566101,
+     37.899566509
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     50.965421441,
+     50.965423984
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     70.670612117,
+     70.670615132
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:4",
+    "M": [
+     79.324195186,
+     79.324196695
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:5",
+    "M": [
+     81.854806697,
+     81.854813567
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:6",
+    "M": [
+     81.854806697,
+     81.854813567
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:7",
+    "M": [
+     84.202985125,
+     84.202986396
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:8",
+    "M": [
+     87.141653767,
+     87.141655754
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:9",
+    "M": [
+     88.635610813,
+     88.635613064
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "4:10",
+    "M": [
+     88.79155001,
+     88.791568179
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     37.899566101,
+     37.899566509
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     69.570764143,
+     69.570764491
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:4",
+    "M": [
+     70.670612117,
+     70.670615132
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:5",
+    "M": [
+     79.324195186,
+     79.324196695
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:6",
+    "M": [
+     77.703223013,
+     77.703223842
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:7",
+    "M": [
+     78.415039627,
+     78.415040814
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:8",
+    "M": [
+     81.854806697,
+     81.854813567
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:9",
+    "M": [
+     86.868132333,
+     86.868134298
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "5:10",
+    "M": [
+     88.146023184,
+     88.146023603
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     69.570764143,
+     69.570764491
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:4",
+    "M": [
+     70.670612117,
+     70.670615132
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:5",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:6",
+    "M": [
+     77.703223013,
+     77.703223842
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:7",
+    "M": [
+     77.703223013,
+     77.703223842
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:8",
+    "M": [
+     77.703223013,
+     77.703223842
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:9",
+    "M": [
+     83.421141277,
+     83.421142015
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "6:10",
+    "M": [
+     86.868132333,
+     86.868134298
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:4",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:5",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:6",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:7",
+    "M": [
+     79.564288399,
+     79.564289197
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:8",
+    "M": [
+     77.703223013,
+     77.703223842
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:9",
+    "M": [
+     82.451941127,
+     82.451941895
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "7:10",
+    "M": [
+     85.568837526,
+     85.568837625
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:4",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:5",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:6",
+    "M": [
+     81.29519254,
+     81.295193636
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:7",
+    "M": [
+     80.388568692,
+     80.388569915
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:8",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:9",
+    "M": [
+     82.77243459,
+     82.77243507
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "8:10",
+    "M": [
+     84.830353866,
+     84.830354129
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:4",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:5",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:6",
+    "M": [
+     81.29519254,
+     81.295193636
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:7",
+    "M": [
+     81.29519254,
+     81.295193636
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:8",
+    "M": [
+     82.77243459,
+     82.77243507
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:9",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "9:10",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     80.092693741,
+     80.092694092
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:4",
+    "M": [
+     79.703500316,
+     79.703500718
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:5",
+    "M": [
+     81.29519254,
+     81.295193636
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:6",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:7",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:8",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:9",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "10:10",
+    "M": [
+     86.285213751,
+     86.285217588
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     70.182528076,
+     70.182529235
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     81.29519254,
+     81.295193636
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:4",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:5",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:6",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:7",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:8",
+    "M": [
+     87.078785717,
+     87.078786888
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:9",
+    "M": [
+     88.8867359,
+     88.88673707
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "11:10",
+    "M": [
+     89.394242709,
+     89.394243049
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     27.856564428,
+     27.856564987
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     86.897789463,
+     86.897789885
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     85.388322597,
+     85.388323018
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:4",
+    "M": [
+     84.094918446,
+     84.094918954
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:5",
+    "M": [
+     89.415905639,
+     89.415906412
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:6",
+    "M": [
+     88.362717095,
+     88.362717868
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:7",
+    "M": [
+     89.862965667,
+     89.862966367
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:8",
+    "M": [
+     89.394242709,
+     89.394243049
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:9",
+    "M": [
+     89.967508581,
+     89.967508946
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:10",
+    "M": [
+     89.932915976,
+     89.932916341
+    ],
+    "A": [
+     27.856564428,
+     27.856564987
+    ],
+    "class": "unreachable",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "absent"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 2300,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "d684b88ef6f63ee2c55c6e0aaaf7319c3e55a5c114765bfe9ebeab323778b204",
+  "cut": {
+   "size": 3,
+   "least_lower_turn_leaving": 24.360933697
+  },
+  "check_ii": {
+   "worst_abs_diff": 9.084e-06,
+   "widest_enclosure": 1.8169e-05,
+   "classes_equal": [
+    110,
+    110
+   ]
+  },
+  "conditioning": {
+   "largest_condition_number": 3608545.205216328,
+   "rank1_residual_bound_deg": "4.072e-14"
+  }
+ },
+ "crossing_rho_0.01": {
+  "mode": "conditional",
+  "rho": 0.01,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   12.857299207,
+   15.142700793
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     88.029325526,
+     89.970674474
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     89.029325526,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     87.013644509,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     88.969865967,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     86.796847486,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     88.969865967,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     86.354580752,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     88.903408574,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     85.345599831,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     88.590125626,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     82.166395866,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     87.769941977,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     79.494622517,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     88.02375956,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     79.494622517,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     88.674507073,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     79.494622517,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     88.887703497,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     79.494622517,
+     88.986355491
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     88.887703497,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     75.478459662,
+     78.521540338
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     12.857299207,
+     15.142700793
+    ],
+    "A": [
+     24.706448079,
+     27.293551921
+    ],
+    "class": "compulsory",
+    "refuted": [
+     "optional",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     88.887703497,
+     90.0
+    ],
+    "A": [
+     12.857299207,
+     15.142700793
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "1e73020b6e6f54bd85a9c183bff262e086cc1fedc3f0440c4bc1fdf641c8aa1b",
+  "check_iii_worst": 0.0
+ },
+ "crossing_rho_0.02": {
+  "mode": "conditional",
+  "rho": 0.02,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   11.688585256,
+   16.311414744
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     87.039009223,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     88.039009223,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     86.007019122,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     87.918151556,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     85.564049605,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     87.918151556,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     84.653048741,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     87.78041042,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     82.533105457,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     87.131750026,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.397217091
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     74.602782909,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     85.397668071,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     68.177799472,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     11.688585256,
+     16.397217091
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     85.939602125,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     68.177799472,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.397217091
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     87.307217612,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     68.177799472,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     87.750524171,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     68.177799472,
+     89.992980878
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "optional",
+    "refuted": [
+     "compulsory",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     87.750524171,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     73.688585256,
+     80.091030103
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     11.688585256,
+     16.311414744
+    ],
+    "A": [
+     23.38029188,
+     28.61970812
+    ],
+    "class": "compulsory",
+    "refuted": [
+     "optional",
+     "absent",
+     "unreachable"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     87.750524171,
+     90.0
+    ],
+    "A": [
+     11.688585256,
+     16.311414744
+    ],
+    "class": "absent",
+    "refuted": [
+     "compulsory",
+     "optional",
+     "unreachable"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "4795fbf6cf05eac48bb7bfb2234b9f7325058e77b8dd6ffff223beeed0365e52",
+  "check_iii_worst": 0.0
+ },
+ "crossing_rho_0.03": {
+  "mode": "conditional",
+  "rho": 0.03,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   10.492889402,
+   24.672764863
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     86.028413794,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     87.028413794,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     84.979451692,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     86.844131221,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     84.300360025,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     86.844131221,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     82.891867679,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     86.629897409,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     79.419911243,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     85.621686972,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     25.543640661
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     65.456359339,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     82.864869074,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     60.020162598,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     10.492889402,
+     25.543640661
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     83.735744872,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     60.020162598,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     25.543640661
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     85.895653831,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     60.020162598,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     86.587551643,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     60.020162598,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     86.587551643,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     72.492889402,
+     81.711220674
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     10.492889402,
+     24.672764863
+    ],
+    "A": [
+     22.020162598,
+     29.979837402
+    ],
+    "class": "open",
+    "refuted": [
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     86.587551643,
+     90.0
+    ],
+    "A": [
+     10.492889402,
+     24.672764863
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "0640a418ffb894793af870c8707cd4374caebc4cdf398011709576a05303439d",
+  "check_iii_worst": 0.0
+ },
+ "crossing_rho_0.04": {
+  "mode": "conditional",
+  "rho": 0.04,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   9.269187952,
+   35.536456231
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     84.996870227,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     85.996870227,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     83.930235777,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     85.747042345,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     83.004450168,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     85.747042345,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     35.785378511
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     81.067141449,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     85.45068706,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     9.269187952,
+     35.785378511
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     75.803327867,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     84.056412259,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     36.785378511
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     54.214621489,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     80.149403185,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     55.463543769,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     9.269187952,
+     36.785378511
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     81.398325465,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     58.624603883,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     36.785378511
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     84.437100644,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     58.624603883,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     85.397824599,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     58.624603883,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     85.397824599,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     71.269187952,
+     83.03714737
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     9.269187952,
+     35.536456231
+    ],
+    "A": [
+     20.624603883,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "optional",
+     "absent"
+    ]
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     85.397824599,
+     90.0
+    ],
+    "A": [
+     9.269187952,
+     35.536456231
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "285fd8d021a25cff1df51e8cc8e4a0c0aa40e3ae92b34edcd0750ede3fb9282b",
+  "check_iii_worst": 0.0
+ },
+ "crossing_rho_0.05": {
+  "mode": "conditional",
+  "rho": 0.05,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   8.016397932,
+   49.836385834
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     83.943675581,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     84.943675581,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     82.85862818,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     84.62608261,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     81.674901482,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     84.62608261,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     50.523141301
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     79.174560982,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     84.241515379,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     8.016397932,
+     50.523141301
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     71.928007151,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     82.432012371,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     51.523141301
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     39.476858699,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     77.2241117,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     41.163614166,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     8.016397932,
+     51.523141301
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     78.910867166,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     57.192064052,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     51.523141301
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     82.928573128,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     57.192064052,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     84.180326814,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     57.192064052,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     84.180326814,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     70.016397932,
+     84.375971433
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     8.016397932,
+     49.836385834
+    ],
+    "A": [
+     19.192064052,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     84.180326814,
+     90.0
+    ],
+    "A": [
+     8.016397932,
+     49.836385834
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "310da945b4185fbe1e2b4dfc7fa1b89c99da48debeb3f5825eee2121e708cc14",
+  "check_iii_worst": 0.0
+ },
+ "crossing_rho_0.06": {
+  "mode": "conditional",
+  "rho": 0.06,
+  "cap": 2,
+  "eps": 20.0,
+  "f": "1:1",
+  "y": "13:2",
+  "B_fy": [
+   6.733372306,
+   72.00621937
+  ],
+  "rows": [
+   {
+    "vertex": "2:1",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "2:2",
+    "M": [
+     82.868090574,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "2:3",
+    "M": [
+     83.868090574,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:1",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "3:2",
+    "M": [
+     81.763846266,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "3:3",
+    "M": [
+     83.480407129,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:1",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "4:2",
+    "M": [
+     80.310196749,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "4:3",
+    "M": [
+     83.480407129,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:1",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     73.204653171
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "5:2",
+    "M": [
+     77.088674981,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "5:3",
+    "M": [
+     83.00102881,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:1",
+    "M": [
+     6.733372306,
+     73.204653171
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "6:2",
+    "M": [
+     67.755936859,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "6:3",
+    "M": [
+     80.744122678,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "7:1",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     74.204653171
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "7:2",
+    "M": [
+     16.795346829,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "7:3",
+    "M": [
+     74.055119956,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "8:1",
+    "M": [
+     18.99378063,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "8:2",
+    "M": [
+     6.733372306,
+     74.204653171
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "8:3",
+    "M": [
+     76.253553757,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:1",
+    "M": [
+     55.720887411,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "9:2",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     74.204653171
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "9:3",
+    "M": [
+     81.36677803,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:1",
+    "M": [
+     55.720887411,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "10:2",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "10:3",
+    "M": [
+     82.933982769,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:1",
+    "M": [
+     55.720887411,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "11:2",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "11:3",
+    "M": [
+     82.933982769,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:1",
+    "M": [
+     68.733372306,
+     85.749329405
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   },
+   {
+    "vertex": "12:2",
+    "M": [
+     6.733372306,
+     72.00621937
+    ],
+    "A": [
+     17.720887411,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": []
+   },
+   {
+    "vertex": "12:3",
+    "M": [
+     82.933982769,
+     90.0
+    ],
+    "A": [
+     6.733372306,
+     72.00621937
+    ],
+    "class": "open",
+    "refuted": [
+     "compulsory",
+     "optional"
+    ]
+   }
+  ],
+  "check_i_worst": 0.0,
+  "all_lines": true,
+  "edges": 207,
+  "protocol": {
+   "angle_unit": "degrees",
+   "arithmetic_recipe": "rolling-scalar-outward-v1",
+   "backend": "inari-2.0.0/faer-0.24.4",
+   "format": "binary64",
+   "method": "rolling-lineage-i001-r3-draft-f-conservative"
+  },
+  "request_hash": "7e72799e16489d8072cca83fca4c8f03e00eb59f93e106179d0aecd399a6f2c7",
+  "check_iii_worst": 0.0
+ }
+}

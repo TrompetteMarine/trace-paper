@@ -1,0 +1,197 @@
+{
+ "scores": {
+  "V1": {
+   "held": true,
+   "failing": [],
+   "min": 0.9395,
+   "max": 0.96,
+   "n": 36
+  },
+  "V2": {
+   "held": true,
+   "false_certificates_on_event": 0,
+   "false_certificates_off_event": 0
+  },
+  "V3 high": {
+   "held": true,
+   "failing": [],
+   "min": 0.995,
+   "max": 1.0,
+   "n": 10
+  },
+  "V3 low": {
+   "held": true,
+   "failing": [],
+   "min": 0.0,
+   "max": 0.0,
+   "n": 13
+  },
+  "V4 high": {
+   "held": true,
+   "failing": [],
+   "min": 1.0,
+   "max": 1.0,
+   "n": 4
+  },
+  "V4 low": {
+   "held": true,
+   "failing": [],
+   "min": 0.0,
+   "max": 0.0,
+   "n": 6
+  },
+  "V5a": {
+   "held": true,
+   "failing": [],
+   "min": 0.0,
+   "max": 0.0001,
+   "n": 20
+  },
+  "V5b": {
+   "held": true,
+   "failing": [],
+   "min": 0.0115,
+   "max": 0.0145,
+   "n": 2
+  },
+  "V5c": {
+   "held": true,
+   "failing": [],
+   "min": 0.093,
+   "max": 0.103,
+   "n": 2
+  },
+  "V6a": {
+   "held": true,
+   "failing": [],
+   "min": 0.0,
+   "max": 0.0006,
+   "n": 20
+  },
+  "V6b": {
+   "held": true,
+   "failing": [],
+   "min": 0.0335,
+   "max": 0.124,
+   "n": 4
+  },
+  "V7": {
+   "held": true,
+   "failing": [],
+   "min": 0.052,
+   "max": 0.331,
+   "n": 4
+  },
+  "V8": {
+   "held": true,
+   "failing": [],
+   "min": 0.8507,
+   "max": 0.8603,
+   "n": 2
+  },
+  "V9": {
+   "held": true,
+   "failing": [],
+   "min": 0.4513,
+   "max": 0.4552,
+   "n": 8
+  },
+  "V10": {
+   "held": true,
+   "failing": [],
+   "min": 0.0,
+   "max": 0.0,
+   "n": 16
+  },
+  "V11a": {
+   "held": true,
+   "failing": [],
+   "min": 2.2318,
+   "max": 7.0673,
+   "n": 8
+  },
+  "V11b": {
+   "held": true,
+   "failing": [],
+   "min": -8.099,
+   "max": -5.1289,
+   "n": 8
+  },
+  "W1": {
+   "held": true,
+   "failing": [],
+   "min": 0.4846,
+   "max": 0.514,
+   "n": 30
+  },
+  "W2a": {
+   "held": true,
+   "failing": [],
+   "min": 0.757,
+   "max": 0.7705,
+   "n": 6
+  },
+  "W2b": {
+   "held": true,
+   "failing": [],
+   "min": 0.0037,
+   "max": 0.0038,
+   "n": 2
+  },
+  "W3": {
+   "held": true,
+   "failing": [],
+   "min": 0.001,
+   "max": 0.0485,
+   "n": 12
+  },
+  "C1": {
+   "held": true,
+   "failing": [],
+   "min": 0.0,
+   "max": 0.006,
+   "n": 4
+  },
+  "bounds_contain_sample_values": true
+ },
+ "oracle_accuracy": {
+  "N=3 K=10": 0.76675,
+  "N=3 K=100": 0.76475,
+  "N=3 K=1000": 0.7705,
+  "N=10 K=10": 0.757,
+  "N=10 K=100": 0.76675,
+  "N=10 K=1000": 0.76075
+ },
+ "auc": {
+  "N=3 K=10 turn 1-2": 0.5139575,
+  "N=3 K=10 turn 2-3": 0.5062225,
+  "N=3 K=10 turn 3-4": 0.507571,
+  "N=3 K=10 turn 4-5": 0.4953165,
+  "N=3 K=10 endpoint turn": 0.5075115,
+  "N=3 K=100 turn 1-2": 0.50679225,
+  "N=3 K=100 turn 2-3": 0.50736375,
+  "N=3 K=100 turn 3-4": 0.50764625,
+  "N=3 K=100 turn 4-5": 0.493343,
+  "N=3 K=100 endpoint turn": 0.49345525,
+  "N=3 K=1000 turn 1-2": 0.5083825,
+  "N=3 K=1000 turn 2-3": 0.49701325,
+  "N=3 K=1000 turn 3-4": 0.49921025,
+  "N=3 K=1000 turn 4-5": 0.49117025,
+  "N=3 K=1000 endpoint turn": 0.49953775,
+  "N=10 K=10 turn 1-2": 0.503973,
+  "N=10 K=10 turn 2-3": 0.504482,
+  "N=10 K=10 turn 3-4": 0.49307775,
+  "N=10 K=10 turn 4-5": 0.49872775,
+  "N=10 K=10 endpoint turn": 0.49302825,
+  "N=10 K=100 turn 1-2": 0.4961455,
+  "N=10 K=100 turn 2-3": 0.498596,
+  "N=10 K=100 turn 3-4": 0.484648,
+  "N=10 K=100 turn 4-5": 0.51312875,
+  "N=10 K=100 endpoint turn": 0.4999335,
+  "N=10 K=1000 turn 1-2": 0.5002495,
+  "N=10 K=1000 turn 2-3": 0.49894025,
+  "N=10 K=1000 turn 3-4": 0.49896275,
+  "N=10 K=1000 turn 4-5": 0.50031475,
+  "N=10 K=1000 endpoint turn": 0.50300375
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "a_group_bound": {
+  "largest_angle_over_bound": 0.831156,
+  "lines_checked": 11064
+ },
+ "b_identified_cone": {
+  "attainment_error_rad": "3e-14",
+  "largest_angle_over_thetastar": 0.996997
+ },
+ "c_gaussian_pivot": {
+  "critical_0_001": 0.039,
+  "dimension": 4,
+  "draws_each": 5000,
+  "ks_statistic": 0.013,
+  "recordings": 40
+ },
+ "d_seven_dates": {
+  "distance_at_tie_both": 0.01,
+  "first_sequence_e1_leads_to_date_3": true,
+  "first_sequence_line_e1_rank_at_end": 2,
+  "largest_distance_first_sequence": 0.01,
+  "largest_distance_second_sequence": 0.084854,
+  "largest_step_deg": 18.0,
+  "second_sequence_ends_on_e2_rank1": true,
+  "second_sequence_leading_lines_deg": [
+   0.0,
+   12.0,
+   30.0,
+   45.0,
+   60.0,
+   78.0,
+   90.0
+  ],
+  "smallest_log_gap_of_any_candidate": 0.02
+ },
+ "e_bound_over_cone": {
+  "limit_large_gap": 1.049958,
+  "ratio_large_gap": 1.049958,
+  "ratio_near_2rho": 1.9999
+ },
+ "f_lenses": {
+  "correlation_matrix_change_worst": "4e-16",
+  "covariance_turn_change_largest_deg": 77.275,
+  "precision_reversal_worst_1_minus_overlap": "1e-15"
+ },
+ "seed": 20261207,
+ "verdict": "holds"
+}

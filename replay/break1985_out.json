@@ -1,0 +1,229 @@
+{
+ "designs": {
+  "L1": {
+   "B_after": 46.422281,
+   "B_before": 46.422281,
+   "blocks_changed": [
+    "1985-1987"
+   ],
+   "change": 0.0,
+   "classes_after": {
+    "20": {
+     "absent": [],
+     "compulsory": [],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_before": {
+    "20": {
+     "absent": [],
+     "compulsory": [],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_same": true,
+   "direct_after": 18.861031,
+   "direct_before": 18.861031,
+   "label": "three years, all ten, cap 1"
+  },
+  "L3": {
+   "B_after": 15.269124,
+   "B_before": 15.370175,
+   "blocks_changed": [
+    "1985-1987"
+   ],
+   "change": -0.101051,
+   "classes_after": {
+    "20": {
+     "absent": [
+      "1961--63"
+     ],
+     "compulsory": [],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_before": {
+    "20": {
+     "absent": [
+      "1961--63"
+     ],
+     "compulsory": [],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_same": true,
+   "direct_after": 18.861031,
+   "direct_before": 18.861031,
+   "label": "three years, all ten, cap 3"
+  },
+  "bills_L2": {
+   "B_after": 16.483669,
+   "B_before": 16.483669,
+   "blocks_changed": [
+    "1985-1987"
+   ],
+   "change": 0.0,
+   "classes_after": {
+    "20": {
+     "absent": [
+      "1961--63"
+     ],
+     "compulsory": [
+      "1958--60",
+      "1964--66"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_before": {
+    "20": {
+     "absent": [
+      "1961--63"
+     ],
+     "compulsory": [
+      "1958--60",
+      "1964--66"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_same": true,
+   "direct_after": 9.1482,
+   "direct_before": 9.1482,
+   "label": "three years, seven bills, cap 2"
+  },
+  "blocks24_L2": {
+   "B_after": 16.789346,
+   "B_before": 16.947545,
+   "blocks_changed": [
+    "1984-1985"
+   ],
+   "change": -0.158199,
+   "classes_after": {
+    "20": {
+     "absent": [
+      "1956--57",
+      "1962--63"
+     ],
+     "compulsory": [
+      "1954--55",
+      "1958--59",
+      "1960--61",
+      "1964--65",
+      "1972--73"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_before": {
+    "20": {
+     "absent": [
+      "1956--57",
+      "1962--63"
+     ],
+     "compulsory": [
+      "1954--55",
+      "1958--59",
+      "1960--61",
+      "1964--65",
+      "1972--73"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_same": true,
+   "direct_after": 23.049008,
+   "direct_before": 23.049008,
+   "label": "two years, all ten, cap 2"
+  },
+  "blocks24_L3": {
+   "B_after": 14.724204,
+   "B_before": 14.724204,
+   "blocks_changed": [
+    "1984-1985"
+   ],
+   "change": 0.0,
+   "classes_after": {
+    "20": {
+     "absent": [
+      "1956--57",
+      "1962--63"
+     ],
+     "compulsory": [
+      "1964--65"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_before": {
+    "20": {
+     "absent": [
+      "1956--57",
+      "1962--63"
+     ],
+     "compulsory": [
+      "1964--65"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_same": true,
+   "direct_after": 23.049008,
+   "direct_before": 23.049008,
+   "label": "two years, all ten, cap 3"
+  },
+  "main": {
+   "B_after": 27.856565,
+   "B_before": 27.856565,
+   "blocks_changed": [
+    "1985-1987"
+   ],
+   "change": 0.0,
+   "classes_after": {
+    "20": {
+     "absent": [],
+     "compulsory": [],
+     "other_ranks_used": 0
+    },
+    "30": {
+     "absent": [
+      "1961--63"
+     ],
+     "compulsory": [
+      "1958--60",
+      "1964--66"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_before": {
+    "20": {
+     "absent": [],
+     "compulsory": [],
+     "other_ranks_used": 0
+    },
+    "30": {
+     "absent": [
+      "1961--63"
+     ],
+     "compulsory": [
+      "1958--60",
+      "1964--66"
+     ],
+     "other_ranks_used": 0
+    }
+   },
+   "classes_same": true,
+   "direct_after": 18.861031,
+   "direct_before": 18.861031,
+   "label": "three years, all ten, cap 2"
+  }
+ },
+ "every_class_same": true,
+ "largest_change_of_B": 0.158199,
+ "omitted_changes": [
+  "1985-07 to 1985-08",
+  "1985-08 to 1985-09"
+ ],
+ "turn_1961_63_to_1967_69": 37.899566
+}

@@ -1,0 +1,6 @@
+# One virtual environment for everything, on CPython 3.14 (EigenTrail 0.3.0 is built for 3.14 only):
+#   python3.14 -m venv .venv && . .venv/bin/activate && python -m pip install -r requirements.txt
+# These are the versions the package was run with; main.py prints the ones it finds.
+eigentrail==0.3.0
+numpy==2.5.5
+scipy==1.18.1
