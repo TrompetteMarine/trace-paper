@@ -1,0 +1,2 @@
+# Keep every file byte for byte, so that SHA256SUMS verifies and the scripts compare equal on every platform.
+* -text

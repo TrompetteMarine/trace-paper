@@ -1,6 +1,6 @@
 # Replication: what `main.py` does and what a PASS establishes
 
-`python main.py` runs the scripts of the paper *Carrying a principal component forward: eigentrails through dated covariance matrices* in the order of Supplement B, Section B4 (`SUPPLEMENT_B.md`), in one virtual environment (`../requirements.txt`, CPython 3.14). It first prints the interpreter and the versions of the three packages it finds beside the versions of `requirements.txt`, and verifies every file against `../SHA256SUMS`; it stops if a file is not the one listed (`--no-verify` skips this). It then runs each script from the top folder and prints one line for it. At the end it puts back the stored content of every file a script rewrote, also after an error or a time limit.
+`python main.py` runs the scripts of the paper *Carrying a principal component forward: eigentrails through dated covariance matrices* in the order of Supplement B, Section B4 (`SUPPLEMENT_B.md`), in one virtual environment (`../requirements.txt`, CPython 3.14). It first prints the interpreter and the versions of the three packages it finds beside the versions of `requirements.txt`, and compares the files with `../SHA256SUMS`; it stops if a listed file that the steps read (anything under `replay/` or `data/`, `numbers_v9.tex`, `requirements.txt`, `main.py`) is missing or changed, and prints a note and goes on if only a document or a figure is (`--no-verify` skips the comparison). It then runs each script from the top folder and prints one line for it. At the end it puts back the stored content of every file a script rewrote, also after an error or a time limit.
 
 ## The three kinds of step
 
@@ -22,76 +22,78 @@ It does not establish the theorems. Their proofs are in the paper and its Supple
 
 ## Verdicts and exit status
 
-`PASS`: as above. `FAIL`: the script exited with an error or ran past the time limit, printed something other than its stored output, or rewrote a file that does not agree with the stored one; the remark gives the reason. `SKIP`: only with `--allow-missing`, for a step whose package is not installed. The exit status is 0 when no step failed and at least one passed, 1 otherwise, 2 when a package of `requirements.txt` is missing and `--allow-missing` was not given, and 3 when a file is not the one `SHA256SUMS` lists.
+`PASS`: as above. `FAIL`: the script exited with an error or ran past the time limit, printed something other than its stored output, or rewrote a file that does not agree with the stored one; the remark gives the reason. `SKIP`: only with `--allow-missing`, for a step whose package is not installed. The exit status is 0 when no step failed and at least one passed, 1 otherwise, 2 when a package of `requirements.txt` is missing and `--allow-missing` was not given, and 3 when a file that the steps read is not the one `SHA256SUMS` lists.
 
 ## Output of a complete run
 
-The complete run of 3 December 2026, in a freshly unpacked copy of this repository, started with `python3.14 main.py --venv`, on Linux x86-64 with two processor cores (Intel Xeon, 2.1 GHz). The times are that machine's. On another machine a remark can report floats that differ within the tolerance.
+The complete run of 3 December 2026, in a fresh clone of a git repository made from these files, started with `python3.14 main.py --venv`, on Linux x86-64 with two processor cores (Intel Xeon, 2.1 GHz). The times are that machine's. On another machine a remark can report floats that differ within the tolerance.
 
 ```
 creating .venv with python 3.14.6
 installing requirements.txt in .venv
 Carrying a principal component forward: eigentrails through dated covariance matrices
-replication of the computed findings: 25 steps
+replication of the computed findings: 26 steps
 python 3.14.6 at .venv/bin/python (virtual environment)
   eigentrail  0.3.0      requirements.txt: 0.3.0
   numpy       2.5.5      requirements.txt: 2.5.5
   scipy       1.18.1     requirements.txt: 1.18.1
 SHA256SUMS: every listed file verified
 
- 1/25  PASS    0.1 s  replay/bypass_check.py                         S2.1; any Python 3, no packages
+ 1/26  PASS    0.1 s  replay/bypass_check.py                         S2.1; any Python 3, no packages
          bypass check: 2405 interior labels on 400 random dated graphs; classes {'compulsory': 876, 'optional': 2809, 'absent': 3066, 'unreachable': 10084}; all five claims hold
- 2/25  PASS    0.4 s  replay/two_terminals.py --eigentrail --check   S4
+ 2/26  PASS    0.3 s  replay/two_terminals.py --eigentrail --check   S4
          check: two_terminals_table.tex reproduced
- 3/25  PASS    6.2 s  replay/crossing13.py --eigentrail --check      Sections 1, 2, 4, 5; S5
+ 3/26  PASS    6.0 s  replay/crossing13.py --eigentrail --check      Sections 1, 2, 4, 5; S5
          check: crossing13_out.json reproduced
- 4/25  PASS   21.3 s  replay/term_structure.py --eigentrail --check  T1
+ 4/26  PASS   21.1 s  replay/term_structure.py --eigentrail --check  T1
          check: term_structure_out.json reproduced
- 5/25  PASS    0.0 s  replay/ts_tables.py --check                    Table T1
+ 5/26  PASS    0.0 s  replay/ts_tables.py --check                    Table T1
          ts_blocks.tex equal
- 6/25  PASS    0.0 s  replay/ts_tables_v9.py --check                 Tables T2 and T3
- 7/25  PASS   35.1 s  replay/break1985.py --check                    T1 (Table T4)
+ 6/26  PASS    0.0 s  replay/ts_tables_v9.py --check                 Tables T2 and T3
+ 7/26  PASS   32.6 s  replay/break1985.py --check                    T1 (Table T4)
          break1985_out.json and data/ts_break.tex equal
- 8/25  PASS    0.3 s  replay/tailflip13.py --check                   Section 5.3, S5
+ 8/26  PASS    0.4 s  replay/tailflip13.py --check                   Section 5.3, S5
          check: tailflip13_out.json reproduced
- 9/25  PASS    0.3 s  replay/signed13.py --check                     Section 5.3, S2.3, S5
+ 9/26  PASS    0.4 s  replay/signed13.py --check                     Section 5.3, S2.3, S5
          signed13_out.json equal
-10/25  PASS    2.7 s  replay/geometry.py --check                     Sections 4 and 9; S2.2, S2.5, S2.6
+10/26  PASS    2.4 s  replay/geometry.py --check                     Sections 4 and 9; S2.2, S2.5, S2.6
          check: geometry_out.json reproduced
-11/25  PASS  111.4 s  replay/geometry_bridge.py --check              Section 3, S3.5 (SciPy; two minutes)
+11/26  PASS   84.5 s  replay/geometry_bridge.py --check              Section 3, S3.5 (SciPy; two minutes)
          geometry_bridge_out.json reproduced
-12/25  PASS  154.2 s  replay/proposition_checks.py                   B1.1 (SciPy; a few minutes)
+12/26  PASS  135.6 s  replay/proposition_checks.py                   B1.1 (SciPy; a few minutes)
          replay/proposition_checks_out.json rewritten, equal byte for byte
-13/25  PASS    2.7 s  replay/carried_checks.py --check               B1.2
+13/26  PASS    2.0 s  replay/carried_checks.py --check               B1.2
          carried_checks_out.json equal
-14/25  PASS    0.4 s  replay/tendate_eigentrail.py                   Section 8, B3.1
+14/26  PASS    0.3 s  replay/edge_cases.py --eigentrail --check      B4: ties, one line, no route
+         edge_cases_out.json reproduced: 6 cases, every asserted answer holds
+15/26  PASS    0.4 s  replay/tendate_eigentrail.py                   Section 8, B3.1
          prints what replay/tendate_out.txt holds (equal)
-15/25  PASS   11.4 s  replay/family_from_eigentrail.py --check       Section 8, B3.2
+16/26  PASS    9.4 s  replay/family_from_eigentrail.py --check       Section 8, B3.2
          check: family_out.json reproduced
-16/25  PASS   54.8 s  replay/uncertain13.py --check                  Section 6.2, S6
+17/26  PASS   47.5 s  replay/uncertain13.py --check                  Section 6.2, S6
          check: uncertain13_out.json reproduced
-17/25  PASS    5.2 s  replay/datadriven.py --check                   Sections 2, 4, 5, 9; S2.3, S5, T1
+18/26  PASS    5.0 s  replay/datadriven.py --check                   Sections 2, 4, 5, 9; S2.3, S5, T1
          datadriven_out.json reproduced
-18/25  PASS    6.9 s  replay/datadriven_regions.py --check           Section 6.2, S6
+19/26  PASS    5.7 s  replay/datadriven_regions.py --check           Section 6.2, S6
          datadriven_regions_out.json reproduced
-19/25  PASS   16.4 s  replay/pc1_control.py --check                  T1
+20/26  PASS   15.8 s  replay/pc1_control.py --check                  T1
          pc1_control_out.json equal
-20/25  PASS    0.2 s  replay/edges13.py --check                      Figure 3, S5
+21/26  PASS    0.3 s  replay/edges13.py --check                      Figure 3, S5
          edges13_out.json equal
-21/25  PASS   30.8 s  replay/experiment/radii.py --check             Section 7, S7, B2
+22/26  PASS   30.6 s  replay/experiment/radii.py --check             Section 7, S7, B2
          radii.json reproduced; largest difference 8.9e-16
-22/25  PASS    0.3 s  replay/experiment/margins.py                   S7, B2
+23/26  PASS    0.3 s  replay/experiment/margins.py                   S7, B2
          replay/experiment/margins.json rewritten, equal byte for byte
-23/25  PASS  119.8 s  replay/experiment/experiment_run.py --check    Section 7, S7, B2
+24/26  PASS  123.5 s  replay/experiment/experiment_run.py --check    Section 7, S7, B2
          experiment_results.json reproduced (0 floats differ, by a relative 0.0e+00 at most); 12 arrays of the five-date pair reproduced (largest difference 0.0e+00 degrees)
-24/25  PASS    0.3 s  replay/experiment/experiment_score.py          S7, B2
+25/26  PASS    0.3 s  replay/experiment/experiment_score.py          S7, B2
          replay/experiment/experiment_scores.json rewritten, equal byte for byte; replay/experiment/experiment_tables.md rewritten, equal byte for byte
-25/25  PASS    0.0 s  replay/numbers_v9.py --check                   every number; Tables 1, S5, B1-B3
+26/26  PASS    0.0 s  replay/numbers_v9.py --check                   every number; Tables 1, S5, B1-B3
          numbers_v9.tex equal
 
-25 steps: 25 PASS, 0 FAIL, 0 SKIP in 581 s
+26 steps: 26 PASS, 0 FAIL, 0 SKIP in 525 s
 ```
 
 ## Checksums
 
-`../SHA256SUMS` lists every file of the repository. From the top folder, `sha256sum -c SHA256SUMS` verifies them (on macOS, `shasum -a 256 -c SHA256SUMS`).
+`../SHA256SUMS` lists every file of the repository except itself and the two dot files, `.gitignore` and `.gitattributes`, which a copy made without hidden files loses and which no step reads. From the top folder, `sha256sum -c SHA256SUMS` verifies the listed files (on macOS, `shasum -a 256 -c SHA256SUMS`). `.gitattributes` asks git to keep every file byte for byte; without it, a checkout that converts line endings changes the text files, and `main.py` then stops.

@@ -12,73 +12,97 @@
      "date": 2,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 3,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 4,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 5,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 6,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 7,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 8,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 9,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 10,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 11,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 12,
      "hi": 78.0,
      "lo": 12.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 13,
      "hi": 76.0,
      "lo": 14.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     }
    ],
    "distinct_turns": [
@@ -298,73 +322,97 @@
      "date": 2,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 3,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 4,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 5,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 6,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 7,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 8,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 9,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 10,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 11,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 12,
      "hi": 77.0,
      "lo": 12.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 13,
      "hi": 64.0,
      "lo": 14.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     }
    ],
    "distinct_turns": [
@@ -495,73 +543,97 @@
      "date": 2,
      "hi": 89.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 3,
      "hi": 88.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 4,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 5,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 6,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 7,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 1
+     "rank": 1,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 8,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 9,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 10,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 11,
      "hi": 87.0,
      "lo": 1.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 12,
      "hi": 76.0,
      "lo": 12.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     },
     {
      "date": 13,
      "hi": 63.0,
      "lo": 14.0,
-     "rank": 2
+     "rank": 2,
+     "status": "carried",
+     "tied_ranks": []
     }
    ],
    "distinct_turns": [
@@ -1058,73 +1130,97 @@
     "date": 2,
     "hi": 89.0,
     "lo": 1.0,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 3,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 4,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 5,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 6,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 7,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 8,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 2
+    "rank": 2,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 9,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 2
+    "rank": 2,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 10,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 2
+    "rank": 2,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 11,
     "hi": 88.0,
     "lo": 1.0,
-    "rank": 2
+    "rank": 2,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 12,
     "hi": 77.0,
     "lo": 12.0,
-    "rank": 2
+    "rank": 2,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 13,
     "hi": 76.0,
     "lo": 2.0,
-    "rank": 2
+    "rank": 2,
+    "status": "carried",
+    "tied_ranks": []
    }
   ],
   "distinct_turns": [
@@ -1260,73 +1356,97 @@
     "date": 2,
     "hi": 75.022867912,
     "lo": 15.269123746,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 3,
     "hi": 70.670613624,
     "lo": 8.556778708,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 4,
     "hi": 50.965422712,
     "lo": 24.360934055,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 5,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 6,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 7,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 8,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 9,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 10,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 11,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 12,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    },
    {
     "date": 13,
     "hi": 51.909184882,
     "lo": 27.856564707,
-    "rank": 1
+    "rank": 1,
+    "status": "carried",
+    "tied_ranks": []
    }
   ],
   "distinct_turns": [

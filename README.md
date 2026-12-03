@@ -34,7 +34,7 @@ Or in one command, which creates `.venv`, installs `requirements.txt` in it and 
 python3.14 main.py --venv
 ```
 
-`main.py` runs the 25 scripts of the paper, each in its checking mode, and prints one line per script: `PASS`, `FAIL` or `SKIP`. It ends with a count and exits with status 0 only if nothing failed. It needs no network once the environment is installed, and it leaves the stored files as they were. [`docs/REPLICATION.md`](docs/REPLICATION.md) says what a `PASS` establishes and shows the output of a complete run.
+`main.py` runs the 26 scripts of the paper, each in its checking mode, and prints one line per script: `PASS`, `FAIL` or `SKIP`. It ends with a count and exits with status 0 only if nothing failed. It needs no network once the environment is installed, and it leaves the stored files as they were. [`docs/REPLICATION.md`](docs/REPLICATION.md) says what a `PASS` establishes and shows the output of a complete run.
 
 ```
 python main.py --list                   # the steps
@@ -49,7 +49,7 @@ python main.py --allow-missing          # run without one of the packages; the s
 | Python | CPython 3.14 |
 | Packages | `eigentrail==0.3.0`, `numpy==2.5.5`, `scipy==1.18.1` (`requirements.txt`) |
 | Platform | EigenTrail 0.3.0 has wheels on the Python Package Index for Linux x86-64, macOS 14 or later on Apple silicon, and Windows x86-64 (as listed there on 2 December 2026). Elsewhere `pip` has to build it from its source distribution, which has compiled Rust components. |
-| Time | The complete run recorded in `docs/REPLICATION.md` took 581 seconds; the time of each step is there. |
+| Time | The complete run recorded in `docs/REPLICATION.md` took 525 seconds; the time of each step is there. |
 
 Most scripts need no package beyond NumPy. SciPy is needed by `replay/geometry_bridge.py` and `replay/proposition_checks.py`. EigenTrail is needed by the three scripts run with `--eigentrail` and by `tendate_eigentrail.py`, `family_from_eigentrail.py`, `uncertain13.py` and `datadriven_regions.py`. `replay/bypass_check.py` and `replay/numbers_v9.py` need no package.
 
@@ -72,6 +72,7 @@ Each row is one step of `main.py`. The last column says where the paper uses the
 | `replay/geometry_bridge.py` | `--check` | Section 3, S3.5 (SciPy; two minutes) |
 | `replay/proposition_checks.py` |   | B1.1 (SciPy; a few minutes) |
 | `replay/carried_checks.py` | `--check` | B1.2 |
+| `replay/edge_cases.py` | `--eigentrail` `--check` | B4: ties, one line, no route |
 | `replay/tendate_eigentrail.py` |   | Section 8, B3.1 |
 | `replay/family_from_eigentrail.py` | `--check` | Section 8, B3.2 |
 | `replay/uncertain13.py` | `--check` | Section 6.2, S6 |
@@ -127,7 +128,7 @@ data/               the table rows the scripts generate for the paper
 numbers_v9.tex      the registry of computed numbers that replay/numbers_v9.py writes
 figures/            the figures, SVG
 docs/               the documents, Markdown
-SHA256SUMS          checksums of every file; verify with: sha256sum -c SHA256SUMS
+SHA256SUMS          checksums of every file but the dot files; verify with: sha256sum -c SHA256SUMS
 CITATION.md         how to cite
 ```
 

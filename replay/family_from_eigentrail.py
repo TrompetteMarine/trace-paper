@@ -171,8 +171,9 @@ def family(S, cap, eps, f, y, mode='point', rho=None, units=None, features=None)
     Bf_lo[f] = 0.0
     if BL > eps:
         R = {v for v, b in Bf_lo.items() if b <= eps}
-        out['cut'] = {'size': len(R), 'least_lower_turn_leaving': min(w for (a, b), w in lo.items()
-                                                                      if a in R and b not in R)}
+        # no edge may leave the set (a target that no route reaches): the least turn leaving is then infinite
+        out['cut'] = {'size': len(R), 'least_lower_turn_leaving': min((w for (a, b), w in lo.items()
+                                                                       if a in R and b not in R), default=INF)}
     return out, (lo, hi), ML, MU, AL, AU
 
 

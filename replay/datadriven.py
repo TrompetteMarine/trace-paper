@@ -39,21 +39,27 @@ def r9(x):
 
 
 def windows(S, cap, f):
-    """Least route cost of every vertex, and the window of every date after the founder's."""
+    """Least route cost of every vertex, and for every date after the founder's what Proposition 1 gives: the
+    carried loading with its window when the least cost is finite and attained once; 'tied', with the ranks that
+    tie and no carried rank, when it is attained twice; 'unreachable' when no vertex of the date has a finite cost.
+    Costs stay in the extended reals until they are written: a date with one line has an infinite second cost."""
     lines, _ = tc.lines_of(S)
     T = len(S)
     V, E = tc.graph(lines, T, cap)
     B = tc.forward(V, E, f)
-    dates = []
+    dates, los, his = [], [], []
     for j in range(f[0] + 1, T + 1):
         costs = sorted((B[v], v[1]) for v in V if v[0] == j)
-        lo, k = costs[0]
+        lo = costs[0][0] if costs else INF
         hi = costs[1][0] if len(costs) > 1 else INF
-        dates.append({'date': j, 'rank': k, 'lo': r9(lo), 'hi': r9(hi)})
-    wlo = max(d['lo'] for d in dates)
-    whi = min(d['hi'] for d in dates if d['hi'] is not None)
+        status = 'unreachable' if lo == INF else 'tied' if lo == hi else 'carried'
+        dates.append({'date': j, 'rank': costs[0][1] if status == 'carried' else None, 'lo': r9(lo), 'hi': r9(hi),
+                      'status': status, 'tied_ranks': [k for c, k in costs if c == lo] if status == 'tied' else []})
+        los.append(lo)
+        his.append(hi)
+    wlo, whi = max(los), min(his)
     turns = sorted(set(round(w, 9) for w in E.values()))
-    return {'cap': cap, 'dates': dates, 'ranks': [d['rank'] for d in dates], 'window': [wlo, whi],
+    return {'cap': cap, 'dates': dates, 'ranks': [d['rank'] for d in dates], 'window': [r9(wlo), r9(whi)],
             'window_nonempty': wlo < whi, 'eligible_edges': len(E), 'distinct_turns': turns}, (lines, V, E, B)
 
 

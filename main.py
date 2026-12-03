@@ -20,7 +20,7 @@ Options
     --list             print the steps and exit
     --only WORD ...    run only the steps whose script name contains one of the words
     --allow-missing    run although a package is missing; the steps that need it are reported SKIP
-    --no-verify        do not verify SHA256SUMS before running
+    --no-verify        do not compare the files with SHA256SUMS before running
     --timeout SECONDS  limit for one step (default 3600)
     --venv             as above
 
@@ -57,6 +57,7 @@ STEPS = [                                      # (script, arguments, where the p
     ('replay/geometry_bridge.py', ['--check'], 'Section 3, S3.5 (SciPy; two minutes)'),
     ('replay/proposition_checks.py', [], 'B1.1 (SciPy; a few minutes)'),
     ('replay/carried_checks.py', ['--check'], 'B1.2'),
+    ('replay/edge_cases.py', ['--eigentrail', '--check'], 'B4: ties, one line, no route'),
     ('replay/tendate_eigentrail.py', [], 'Section 8, B3.1'),
     ('replay/family_from_eigentrail.py', ['--check'], 'Section 8, B3.2'),
     ('replay/uncertain13.py', ['--check'], 'Section 6.2, S6'),
@@ -71,6 +72,7 @@ STEPS = [                                      # (script, arguments, where the p
     ('replay/numbers_v9.py', ['--check'], 'every number; Tables 1, S5, B1-B3'),
 ]
 WATCHED = ('replay', 'data', 'numbers_v9.tex')            # what a step may read or rewrite
+READ_BY_THE_RUN = WATCHED + ('requirements.txt', 'main.py')   # a listed file here that is not the file listed stops the run
 PRINTED = {'replay/tendate_eigentrail.py': 'replay/tendate_out.txt'}   # a script that prints: its stored output
 TOLERANCE = 1e-9                               # for a float of a rewritten JSON file, relative, and absolute below one
 NUMBER = re.compile(r'[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?')
@@ -119,17 +121,22 @@ def environment():
 
 
 def checksums():
-    """The files that do not have the checksum SHA256SUMS lists for them; None if there is no list."""
+    """The listed files that are missing or do not have the checksum SHA256SUMS lists for them, in two lists: those
+    the run reads (the scripts and their stored outputs, the data, the registry, requirements.txt and this file),
+    and the others (documents and figures, which no step reads). None if there is no list."""
     listing = ROOT / 'SHA256SUMS'
     if not listing.exists():
         return None
-    bad = []
+    read, other = [], []
     for line in listing.read_text().splitlines():
+        if not line.strip():
+            continue
         digest, name = line.split(None, 1)
-        p = ROOT / name.strip()
+        name = name.strip()
+        p = ROOT / name
         if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != digest:
-            bad.append(name.strip())
-    return bad
+            (read if name.split('/')[0] in READ_BY_THE_RUN else other).append(name)
+    return read, other
 
 
 def in_venv(rest):
@@ -291,7 +298,7 @@ def main():
     ap.add_argument('--list', action='store_true', help='print the steps and exit')
     ap.add_argument('--only', nargs='+', metavar='WORD', help='run only the steps whose script name contains a word')
     ap.add_argument('--allow-missing', action='store_true', help='report SKIP for steps whose package is missing')
-    ap.add_argument('--no-verify', action='store_true', help='do not verify SHA256SUMS before running')
+    ap.add_argument('--no-verify', action='store_true', help='do not compare the files with SHA256SUMS before running')
     ap.add_argument('--timeout', type=int, default=3600, metavar='SECONDS', help='limit for one step')
     ap.add_argument('--venv', action='store_true', help='create .venv, install requirements.txt, run there')
     a = ap.parse_args()
@@ -315,12 +322,16 @@ def main():
         bad = checksums()
         if bad is None:
             print('SHA256SUMS: not found, nothing verified')
-        elif bad:
-            print('SHA256SUMS: %d files are not the files it lists: %s%s\nRestore them, or run with --no-verify.'
-                  % (len(bad), ', '.join(bad[:5]), ' ...' if len(bad) > 5 else ''))
-            return 3
         else:
-            print('SHA256SUMS: every listed file verified')
+            read, other = bad
+            few = lambda names: ', '.join(names[:5]) + (' ...' if len(names) > 5 else '')
+            if other:
+                print('SHA256SUMS: note: %d listed files that no step reads are missing or changed: %s' % (len(other), few(other)))
+            if read:
+                print('SHA256SUMS: %d listed files that the steps read are missing or changed: %s\n'
+                      'Restore them, or run with --no-verify.' % (len(read), few(read)))
+                return 3
+            print('SHA256SUMS: every listed file that the steps read verified' if other else 'SHA256SUMS: every listed file verified')
     print()
     count, t_all = {'PASS': 0, 'FAIL': 0, 'SKIP': 0}, time.time()
     try:

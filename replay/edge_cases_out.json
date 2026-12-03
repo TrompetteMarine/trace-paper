@@ -1,0 +1,89 @@
+{
+ "tie": {
+  "dates": [
+   {
+    "date": 2,
+    "rank": null,
+    "lo": 45.0,
+    "hi": 45.0,
+    "status": "tied",
+    "tied_ranks": [
+     1,
+     2
+    ]
+   }
+  ],
+  "ranks": [
+   null
+  ],
+  "window": [
+   45.0,
+   45.0
+  ],
+  "window_nonempty": false
+ },
+ "one_line": {
+  "dates": [
+   {
+    "date": 2,
+    "rank": 1,
+    "lo": 0.0,
+    "hi": null,
+    "status": "carried",
+    "tied_ranks": []
+   }
+  ],
+  "ranks": [
+   1
+  ],
+  "window": [
+   0.0,
+   null
+  ],
+  "window_nonempty": true
+ },
+ "planar_skip": {
+  "60_60": [
+   0.0,
+   60.0
+  ],
+  "12_14": [
+   2.0,
+   26.0
+  ]
+ },
+ "three_dates": {
+  "costs": {
+   "2:1": 8.0,
+   "2:2": 82.0,
+   "3:1": 8.0,
+   "3:2": 74.0
+  },
+  "ranks": [
+   1,
+   1
+  ],
+  "window": [
+   8.0,
+   74.0
+  ],
+  "carried_loadings_apart": 16.0
+ },
+ "four_dates": {
+  "rho": 0.02,
+  "lower_cost": 0.0,
+  "upper_cost": 90.0,
+  "distance_to_the_tie": 0.003327790093,
+  "true_cost_of_the_tie_sequence": "inf",
+  "reading": "an upper cost of 90 degrees claims nothing: the sequence with diag(3,3,1) at the two interior dates lies in the regions and has no line there, so no route"
+ },
+ "no_route": {
+  "B_fy": [
+   "inf",
+   "inf"
+  ],
+  "least_lower_turn_leaving_the_cut": "inf",
+  "cut_size": 1,
+  "all_lines": false
+ }
+}
